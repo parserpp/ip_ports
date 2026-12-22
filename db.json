@@ -1,1 +1,69 @@
-{"http_high_anonymous": [{"type": "http", "host": "46.35.9.110", "port": 80, "anonymity": "high_anonymous", "country": "FR", "response_time": 0.44, "from": "proxylist"}, {"type": "http", "host": "77.38.244.214", "port": 80, "anonymity": "high_anonymous", "country": "LV", "response_time": 0.53, "from": "proxylist"}, {"type": "http", "host": "203.19.38.114", "port": 1080, "anonymity": "high_anonymous", "country": "CN", "response_time": 0.98, "from": "proxylist"}], "http_transparent": [{"type": "http", "host": "51.159.110.222", "port": 8081, "anonymity": "transparent", "country": "FR", "response_time": 0.65, "from": "proxylist"}]}
+{
+  "http_high_anonymous": [
+    {
+      "type": "http",
+      "host": "46.35.9.110",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "FR",
+      "response_time": 0.41,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "203.19.38.114",
+      "port": 1080,
+      "anonymity": "high_anonymous",
+      "country": "CN",
+      "response_time": 0.88,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "77.38.244.214",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "LV",
+      "response_time": 0.9,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "39.175.75.53",
+      "port": 30001,
+      "anonymity": "high_anonymous",
+      "country": "CN",
+      "response_time": 0.98,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "51.75.206.209",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "FR",
+      "response_time": 1.22,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "173.181.143.245",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "CA",
+      "response_time": 2.41,
+      "from": "proxylist"
+    }
+  ],
+  "http_transparent": [
+    {
+      "type": "http",
+      "host": "51.159.110.222",
+      "port": 8081,
+      "anonymity": "transparent",
+      "country": "FR",
+      "response_time": 0.56,
+      "from": "proxylist"
+    }
+  ]
+}
