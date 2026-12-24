@@ -1,1 +1,123 @@
-{"http_high_anonymous": [{"type": "http", "host": "104.168.154.98", "port": 3128, "anonymity": "high_anonymous", "country": "US", "response_time": 0.18, "from": "proxylist"}, {"type": "http", "host": "34.122.187.196", "port": 80, "anonymity": "high_anonymous", "country": "US", "response_time": 0.23, "from": "proxylist"}, {"type": "http", "host": "79.174.12.190", "port": 80, "anonymity": "high_anonymous", "country": "RU", "response_time": 0.78, "from": "proxylist"}, {"type": "http", "host": "109.236.88.82", "port": 80, "anonymity": "high_anonymous", "country": "NL", "response_time": 0.69, "from": "proxylist"}], "http_transparent": [{"type": "http", "host": "197.164.101.13", "port": 1976, "anonymity": "transparent", "country": "EG", "response_time": 0.67, "from": "proxylist"}, {"type": "http", "host": "103.156.17.127", "port": 8282, "anonymity": "transparent", "country": "ID", "response_time": 0.89, "from": "proxylist"}]}
+{
+  "http_high_anonymous": [
+    {
+      "type": "http",
+      "host": "104.168.154.98",
+      "port": 3128,
+      "anonymity": "high_anonymous",
+      "country": "US",
+      "response_time": 0.16,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "34.122.187.196",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "US",
+      "response_time": 0.18,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "109.236.88.82",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "NL",
+      "response_time": 0.51,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "79.174.12.190",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "RU",
+      "response_time": 0.63,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "115.127.31.66",
+      "port": 8080,
+      "anonymity": "high_anonymous",
+      "country": "BD",
+      "response_time": 1.0,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "45.186.23.2",
+      "port": 8080,
+      "anonymity": "high_anonymous",
+      "country": "AR",
+      "response_time": 1.77,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "143.198.135.176",
+      "port": 80,
+      "anonymity": "high_anonymous",
+      "country": "US",
+      "response_time": 2.1,
+      "from": "proxylist"
+    }
+  ],
+  "http_transparent": [
+    {
+      "type": "http",
+      "host": "47.52.223.161",
+      "port": 5872,
+      "anonymity": "transparent",
+      "country": "HK",
+      "response_time": 0.51,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "197.164.101.13",
+      "port": 1976,
+      "anonymity": "transparent",
+      "country": "EG",
+      "response_time": 0.61,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "103.156.17.127",
+      "port": 8282,
+      "anonymity": "transparent",
+      "country": "ID",
+      "response_time": 1.08,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "9.246.73.92",
+      "port": 8080,
+      "anonymity": "transparent",
+      "country": "US",
+      "response_time": 1.2,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "163.61.224.34",
+      "port": 8080,
+      "anonymity": "transparent",
+      "country": "unknown",
+      "response_time": 1.47,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "179.84.72.179",
+      "port": 8085,
+      "anonymity": "transparent",
+      "country": "BR",
+      "response_time": 2.21,
+      "from": "proxylist"
+    }
+  ]
+}
