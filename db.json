@@ -1,1 +1,78 @@
-{"http_high_anonymous": [{"type": "http", "host": "104.168.154.125", "port": 3128, "anonymity": "high_anonymous", "country": "US", "response_time": 0.22, "from": "proxylist"}, {"type": "http", "host": "104.168.154.98", "port": 3128, "anonymity": "high_anonymous", "country": "US", "response_time": 0.21, "from": "proxylist"}, {"type": "http", "host": "20.46.182.95", "port": 8080, "anonymity": "high_anonymous", "country": "JP", "response_time": 0.65, "from": "proxylist"}, {"type": "http", "host": "103.65.237.92", "port": 5678, "anonymity": "high_anonymous", "country": "ID", "response_time": 0.91, "from": "proxylist"}], "http_transparent": [{"type": "http", "host": "103.211.103.170", "port": 3128, "anonymity": "transparent", "country": "HK", "response_time": 0.54, "from": "proxylist"}]}
+{
+  "http_high_anonymous": [
+    {
+      "type": "http",
+      "host": "104.168.154.125",
+      "port": 3128,
+      "anonymity": "high_anonymous",
+      "country": "US",
+      "response_time": 0.14,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "104.168.154.98",
+      "port": 3128,
+      "anonymity": "high_anonymous",
+      "country": "US",
+      "response_time": 0.15,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "20.46.182.95",
+      "port": 8080,
+      "anonymity": "high_anonymous",
+      "country": "JP",
+      "response_time": 0.52,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "203.95.196.188",
+      "port": 8080,
+      "anonymity": "high_anonymous",
+      "country": "KH",
+      "response_time": 0.97,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "210.8.69.106",
+      "port": 808,
+      "anonymity": "high_anonymous",
+      "country": "AU",
+      "response_time": 1.14,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "103.65.237.92",
+      "port": 5678,
+      "anonymity": "high_anonymous",
+      "country": "ID",
+      "response_time": 1.53,
+      "from": "proxylist"
+    }
+  ],
+  "http_transparent": [
+    {
+      "type": "http",
+      "host": "103.211.103.170",
+      "port": 3128,
+      "anonymity": "transparent",
+      "country": "HK",
+      "response_time": 0.39,
+      "from": "proxylist"
+    },
+    {
+      "type": "http",
+      "host": "201.7.31.173",
+      "port": 8080,
+      "anonymity": "transparent",
+      "country": "BR",
+      "response_time": 2.62,
+      "from": "proxylist"
+    }
+  ]
+}
