@@ -1,13 +1,1 @@
-{
-  "http_high_anonymous": [
-    {
-      "type": "http",
-      "host": "181.143.237.211",
-      "port": 8085,
-      "anonymity": "high_anonymous",
-      "country": "CO",
-      "response_time": 0.41,
-      "from": "proxylist"
-    }
-  ]
-}
+{"http_high_anonymous": [{"type": "http", "host": "34.122.187.196", "port": 80, "anonymity": "high_anonymous", "country": "US", "response_time": 0.23, "from": "proxylist"}, {"type": "http", "host": "45.186.23.2", "port": 8080, "anonymity": "high_anonymous", "country": "AR", "response_time": 0.83, "from": "proxylist"}], "http_transparent": [{"type": "http", "host": "51.159.110.222", "port": 8081, "anonymity": "transparent", "country": "FR", "response_time": 0.53, "from": "proxylist"}, {"type": "http", "host": "103.28.37.131", "port": 3128, "anonymity": "transparent", "country": "VN", "response_time": 0.93, "from": "proxylist"}]}
